@@ -1,0 +1,11 @@
+@import "tailwindcss";
+body{background:radial-gradient(900px 600px at 20% 0,#2b145555,transparent),radial-gradient(800px 500px at 100% 30%,#0b3a4a44,transparent),#050812;color:#e8ebf7;font-family:Inter,system-ui,sans-serif;min-height:100vh}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif}
+.card{background:#0b1020cc;border:1px solid #27345c80;border-radius:1rem;padding:1.5rem}
+.btn{display:inline-flex;gap:.5rem;align-items:center;justify-content:center;padding:.7rem 1.3rem;border-radius:.6rem;background:linear-gradient(90deg,#3b7de8,#8257d9);font-size:.875rem;font-weight:600;cursor:pointer}
+.btn:hover{box-shadow:0 0 24px #5b6bff77}.btn:disabled{opacity:.4}
+.ghost{background:transparent;border:1px solid #33406b}
+.grad{background:linear-gradient(90deg,#3b82f6,#a855f7,#22d3ee);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pill{display:inline-block;border:1px solid #2c4a8a;background:#101b3d;color:#60a5fa;border-radius:999px;padding:.25rem .8rem;font-size:.75rem;font-weight:600;margin-bottom:1rem}
+.field{width:100%;margin-top:.4rem;padding:.8rem 1rem;border-radius:.6rem;background:#0a0f22;border:1px solid #27345c}
+.field:focus{outline:2px solid #3b82f6}
